@@ -1,0 +1,13 @@
+site_name: DevOps documentation
+site_description: Учебный проект по CI и публикации документации
+site_url: https://dmvlk.github.io/devops-docs/
+repo_url: https://github.com/dmvlk/devops-docs
+repo_name: dmvlk/devops-docs
+
+theme:
+  name: readthedocs
+
+nav:
+  - Главная: index.md
+  - Проверка кода: ci.md
+  - Публикация: deployment.md
